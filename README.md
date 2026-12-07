@@ -17,6 +17,7 @@ AtlasShop is a fictional Moroccan online retailer operating in Casablanca and Na
 | [05](chapters/05-backup-recovery-and-health.md) | Backup, recovery and health | Schedule backups, test restoration, inspect integrity and performance, practice PITR |
 | [06](chapters/06-clusters-and-replication.md) | Clusters and replication | Manage PostgreSQL instances, physical and logical replicas, and practice failover |
 | [07](chapters/07-distributed-databases-and-scaling.md) | Distributed systems and scaling | Scale vertically/horizontally, use FDW, partition data, route reads and cache with Redis |
+| [08](chapters/08-final-homework.md) | Final Homework | SSH & PostgreSQL Cluster Telemetry Web App |
 
 ## 3. Lab environment
 
