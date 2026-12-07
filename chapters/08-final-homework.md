@@ -11,8 +11,4 @@ Build a web application with a backend in any language of your choice that conne
 * Build a web frontend with charts, summary cards, node switching, and live updates modeled on the demo dashboard.
 
 ### Demo of the app in action
-<video controls height="100%" width="100%">
-  <source src="https://github.com/mehdiaitsaid/PostgreSQL-Database-Administration-Lab/blob/main/chapters/homework-demo.webm" type="video/webm">
-  Your browser does not support the video tag.
-</video>
-
+[https://github.com/mehdiaitsaid/PostgreSQL-Database-Administration-Lab/blob/main/chapters/homework-demo.webm](https://github.com/mehdiaitsaid/PostgreSQL-Database-Administration-Lab/raw/refs/heads/main/chapters/homework-demo.webm)
