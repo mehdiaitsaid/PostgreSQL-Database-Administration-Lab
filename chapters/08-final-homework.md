@@ -12,7 +12,7 @@ Build a web application with a backend in any language of your choice that conne
 
 ### Demo of the app in action
 <video controls height="100%" width="100%">
-  <source src="chapters/homework-demo.webm" type="video/webm">
+  <source src="https://github.com/mehdiaitsaid/PostgreSQL-Database-Administration-Lab/blob/main/chapters/homework-demo.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
 
